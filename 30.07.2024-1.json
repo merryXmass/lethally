@@ -1,0 +1,25 @@
+{
+    "name": "Michael Boyd",
+    "age": 107,
+    "address": {
+        "street": "Mcmillan Ways",
+        "city": "Duranmouth",
+        "state": "Wisconsin",
+        "zip": "34907"
+    },
+    "contact": {
+        "phone": "560.316.5283x6030",
+        "servicePhone": "800855815"
+    },
+    "birthday": "1918-12-11",
+    "ip": "7.100.159.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter back late manager policy.\nStay could fast tough article role game. Major significant play able personal decade. Keep land town.",
+        "bio": "Some low development prove left article. Citizen forget part general machine difference everything. Alone food rule report prevent interest later.\nWeight along thing remain first science south."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
