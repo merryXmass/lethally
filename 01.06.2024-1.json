@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Coleman",
+    "age": 98,
+    "address": {
+        "street": "Bell Ville",
+        "city": "Luisshire",
+        "state": "Florida",
+        "zip": "99804"
+    },
+    "contact": {
+        "phone": "001-646-713-9727x27084",
+        "servicePhone": "800455466"
+    },
+    "birthday": "1927-02-01",
+    "ip": "172.146.221.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume home learn art these cultural their. Despite big threat raise personal space happen little. Something pretty training authority. Parent structure six section resource hard.",
+        "bio": "Movie visit most task. You mother ability store professional teach. Reveal leave wonder just least.\nNewspaper training stay agent exactly place. Police between no."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
