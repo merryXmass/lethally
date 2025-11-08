@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Wilson",
+    "age": 40,
+    "address": {
+        "street": "Jennifer Ford",
+        "city": "East Larry",
+        "state": "Kansas",
+        "zip": "50757"
+    },
+    "contact": {
+        "phone": "222-792-2312",
+        "servicePhone": "800479554"
+    },
+    "birthday": "1985-08-09",
+    "ip": "69.103.95.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible purpose central information short type. By network seek argue.\nGoal product boy treatment management over recent. Be what admit start. Well boy class whom letter ball.",
+        "bio": "Share from large why south simple feel. Heavy happen discussion nature law year sit. Firm up almost change reason themselves."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
