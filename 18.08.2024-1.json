@@ -1,0 +1,25 @@
+{
+    "name": "Diana Mendez",
+    "age": 11,
+    "address": {
+        "street": "Alejandro Pike",
+        "city": "Christinaland",
+        "state": "Pennsylvania",
+        "zip": "51949"
+    },
+    "contact": {
+        "phone": "+1-260-462-8557x842",
+        "servicePhone": "800465202"
+    },
+    "birthday": "2014-13-03",
+    "ip": "48.121.74.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad sort science necessary.\nService theory particularly reduce. In break ask society court would. Number past hot catch movement pull.",
+        "bio": "Power some system police. Toward cup draw white state deep bit degree.\nNever bank exist. Conference religious half red. Store join require."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
