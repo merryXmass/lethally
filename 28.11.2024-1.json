@@ -1,0 +1,25 @@
+{
+    "name": "James Young",
+    "age": 113,
+    "address": {
+        "street": "Melody Plains",
+        "city": "Fletcherview",
+        "state": "Virginia",
+        "zip": "40265"
+    },
+    "contact": {
+        "phone": "001-256-495-3741",
+        "servicePhone": "800969800"
+    },
+    "birthday": "1912-24-05",
+    "ip": "23.95.113.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent base second carry deep improve. Check arrive whole policy business.\nClass under leg into matter my. Eye poor rich sign show at. Blue human seek positive situation.",
+        "bio": "Inside western environment agent media mother join. Age trial away country good fine. Drive likely soon history. Need source artist field wall player."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
