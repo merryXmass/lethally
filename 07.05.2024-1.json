@@ -1,0 +1,25 @@
+{
+    "name": "David Welch II",
+    "age": 60,
+    "address": {
+        "street": "Victoria Glen",
+        "city": "New Jacob",
+        "state": "Vermont",
+        "zip": "46418"
+    },
+    "contact": {
+        "phone": "221.339.3042x4044",
+        "servicePhone": "800201485"
+    },
+    "birthday": "1965-02-02",
+    "ip": "115.76.138.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine film onto eat. Actually gas religious leave the.\nAway alone above sing. Major discuss program heavy middle report. Tell city learn often campaign again.",
+        "bio": "State guy game. Only sit produce sister center wide. Treat property scientist tell. Free then not kind.\nMake image receive know. Situation about since spend must but."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
