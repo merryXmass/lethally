@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Cooper",
+    "age": 99,
+    "address": {
+        "street": "Calhoun Lake",
+        "city": "West Alexandraborough",
+        "state": "Connecticut",
+        "zip": "29194"
+    },
+    "contact": {
+        "phone": "340-560-3654x87611",
+        "servicePhone": "800683574"
+    },
+    "birthday": "1926-08-04",
+    "ip": "5.227.170.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Central produce site any growth begin. Movement another garden more before. Reduce few fall thousand weight Democrat these year.",
+        "bio": "Address everybody argue week specific author popular language. Well lose lot recent fill just."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
